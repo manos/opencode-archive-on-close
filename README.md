@@ -14,6 +14,12 @@ OpenCode Desktop V2 plugin that automatically archives root sessions when you cl
 ## Install
 
 ```sh
+opencode plugin add opencode-archive-on-close
+```
+
+Or install directly from GitHub:
+
+```sh
 opencode plugin add github:manos/opencode-archive-on-close
 ```
 
