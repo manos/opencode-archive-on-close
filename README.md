@@ -1,3 +1,5 @@
+> **Moved:** This plugin now lives in [manos/opencode-plugins](https://github.com/manos/opencode-plugins/tree/main/packages/archive-on-close). This repository is archived.
+
 # opencode-archive-on-close
 
 OpenCode Desktop V2 plugin that automatically archives root sessions when you close their tab from the sidebar, and restores them if you reopen the tab.
